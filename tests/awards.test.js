@@ -94,5 +94,9 @@ test('drafts: within the Discord limit, and a name cannot ping', () => {
     assert.ok(d.text.length <= CFG.postMaxChars, d.file + ' is too long');
     assert.ok(!/@everyone|@here|<@/.test(d.text), d.file + ' holds a ping');
     assert.ok(!/[*][*]bold[*][*]/.test(d.text), d.file + ' lets a name set its own bold');
+    assert.ok(!d.text.includes('://'), d.file + ' holds a link nobody configured');
   }
+  const linked = posts.all(stats, assigned, RULES, 'https://example.invalid/wrapped');
+  assert.ok(linked[0].text.endsWith('https://example.invalid/wrapped/2026/'), 'the recap ends with the link to the year page');
+  assert.ok(linked.slice(1).every(d => !d.text.includes('://')), 'only the recap carries the link');
 });

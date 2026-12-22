@@ -87,7 +87,9 @@
   "output": {
     "pageName": "hangout-wrapped-{year}.html",
     "postsFolder": "hangout-wrapped-{year}-posts",
-    "downloads": "C:/Users/Doerk/Downloads"
+    "downloads": "C:/Users/Doerk/Downloads",
+    "siteUrl": "https://jordan-doerksen.github.io/hangout-wrapped/",
+    "_siteUrl": "The public site. The server recap draft ends with a link to the year's page: siteUrl + year + '/'. Empty = no link in the draft."
   },
   "postMaxChars": 2000
 }

@@ -66,7 +66,8 @@ are written to text files. The tool sends nothing.
     word needs `thresholds.minWordUses` uses. Swear words are counted and never shown.
 11. **The drafts are text files.** LOW. `build` writes each to `out/posts/` and copies them to
     Downloads. Each is 2000 characters or fewer; the build fails if one is longer. A draft names a member
-    by display name and pings nobody.
+    by display name and pings nobody. The server recap ends with a link to the year's public page,
+    built from `output.siteUrl` in `config/wrapped.json`; no other draft holds a link.
 12. **The page is static.** MEDIUM. All content is in the HTML before any script runs. The page has no
     script. Charts are HTML and CSS bars. Motion is CSS only, inside
     `@media (prefers-reduced-motion: no-preference)`; the rest state of every element is visible.
@@ -134,3 +135,5 @@ are written to text files. The tool sends nothing.
 - 2026-12-22 — The owner's word: a git repository, a public page, and a run every year. Decisions
   15, 16 and 17 added; decision 4 changed from a fixed window to a `year` setting; `publish` added to
   decision 3; constraint 4 states what is public; open question 2 closed.
+- 2026-12-22 — The owner's word: the server recap draft carries the link to the public page
+  (decision 11).

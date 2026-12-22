@@ -29,7 +29,7 @@ try {
   }
   fs.writeFileSync(path.join(OUT, CFG.output.pageName), html);
 
-  const drafts = posts.all(stats, assigned, RULES);
+  const drafts = posts.all(stats, assigned, RULES, CFG.output.siteUrl);
   const postDir = path.join(OUT, 'posts');
   fs.rmSync(postDir, { recursive: true, force: true });
   fs.mkdirSync(postDir, { recursive: true });
