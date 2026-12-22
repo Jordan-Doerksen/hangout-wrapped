@@ -8,6 +8,8 @@
     "scan": "node scripts/scan.js",
     "stats": "node scripts/stats.js",
     "build": "node scripts/build.js",
+    "check": "node scripts/check-page.js",
+    "publish": "node scripts/publish.js",
     "test": "node --test \"tests/*.test.js\""
   },
   "engines": { "node": ">=18" }

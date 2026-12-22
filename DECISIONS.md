@@ -21,7 +21,8 @@ are written to text files. The tool sends nothing.
 3. **The token stays secret.** `lib/env.js` reads `BOT_TOKEN` and `GUILD_ID` from
    `..\ask-johnny\.env` and nothing else. The token is never printed and never logged.
 4. **Raw messages stay on this PC.** `data/` and `out/` are gitignored. No message text goes to an
-   outside service.
+   outside service. The built page holds names and numbers and no message text; it is public by the
+   owner's ruling (decision 15). Nothing else leaves this PC.
 5. **Show nothing rather than something false.** A statistic below its threshold is `null`, and the page
    leaves it out. Absent is not zero.
 6. **Friendly teasing only.** Lines are about chat habits. No line is about health, money, family, looks
@@ -38,8 +39,10 @@ are written to text files. The tool sends nothing.
 3. **One script for each step.** MEDIUM. `scan` (network, writes `data/`), `scan-reactions` (network,
    optional, reads who gave each reaction), `stats` (pure, reads `data/`, writes `out/stats.json`),
    `build` (reads `out/stats.json`, writes the page and the drafts), `check-page` (measures the built
-   page in a headless browser). A change to a joke or a threshold does not need a new scan.
-4. **Window: calendar year 2026, Atlantic time.** LOW. `config/wrapped.json` `window` and `timezone`.
+   page in a headless browser), `publish` (copies the page into `docs/`). A change to a joke or a
+   threshold does not need a new scan.
+4. **Window: one calendar year, Atlantic time.** LOW. `config/wrapped.json` `year` and `timezone`;
+   `--year 2027` on any script overrides the year for one run (decision 16).
    The page states the window and the scan date. Hours and weekdays are in the configured time zone
    for every member; the page says so, because members live in more than one zone.
 5. **Channels read: text, announcement and voice-chat channels, their active threads and their public
@@ -74,6 +77,16 @@ are written to text files. The tool sends nothing.
     reaction, not the givers. `scan-reactions` asks Discord for the givers, one request for each
     emoji on each message. Without its file, "reactions given", "biggest fan" and the Hype Man award
     are left out, and the page says so.
+15. **The page is public, on its own GitHub page.** HIGH. The owner's ruling, 2026-12-22, from three
+    options (own GitHub page; a password page; his portfolio site). `docs/` on `main` is served by
+    GitHub Pages with no build step and no Actions run. `docs/<year>/index.html` is one year;
+    `docs/index.html` lists the years. Each page carries a "do not index" tag, and `publish` refuses
+    a page without it. **A public page can be cached and copied; it cannot be fully withdrawn.**
+    Only the page is published: never message data, statistics or the draft posts.
+16. **It runs once a year, started by a person.** LOW. Each year has its own folders, `data/<year>/`
+    and `out/<year>/`, so a new year never mixes with an old one. The hidden-word list is shared by
+    every year. Nothing runs on a timer: the yearly run starts when the owner asks for it.
+17. **MIT licence for the code.** LOW. The pages in `docs/` are not offered for reuse.
 
 ## The page (WEB-02, WEB-11)
 
@@ -110,7 +123,7 @@ are written to text files. The tool sends nothing.
 | # | Question | Owner |
 |---|---|---|
 | 1 | Which drafts are posted, and to which channel. Each post needs the owner's typed word. | Owner |
-| 2 | Whether the page is shared with the server, and how (a file, or a hosted page). | Owner |
+| 2 | Answered 2026-12-22: public, on its own GitHub page (decision 15). | Closed |
 
 ## Change log
 
@@ -118,3 +131,6 @@ are written to text files. The tool sends nothing.
 - 2026-12-22 — After the first scan: decision 9 changed from hand-approved quotes to no quotes;
   decision 10 made fail-closed with prefixes; decisions 13 and 14 added; the server-name guard added
   to constraint 2; `check-page` added to decision 3.
+- 2026-12-22 — The owner's word: a git repository, a public page, and a run every year. Decisions
+  15, 16 and 17 added; decision 4 changed from a fixed window to a `year` setting; `publish` added to
+  decision 3; constraint 4 states what is public; open question 2 closed.
