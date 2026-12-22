@@ -1,0 +1,14 @@
+{
+  "name": "hangout-wrapped",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A read-only year recap of one Discord server: scan, statistics, one HTML page, draft posts. It sends nothing.",
+  "scripts": {
+    "proof": "node scripts/scan.js --proof",
+    "scan": "node scripts/scan.js",
+    "stats": "node scripts/stats.js",
+    "build": "node scripts/build.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "engines": { "node": ">=18" }
+}

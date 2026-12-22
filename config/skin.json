@@ -1,0 +1,23 @@
+{
+  "_what": "The skin 'Award night': the one token file for the page. A dark stage, one warm gold accent for awards and headline numbers, one cool accent for data. Change a colour here, never in lib/render.js.",
+  "tokens": {
+    "ground": "#110e14",
+    "stage": "#19141f",
+    "panel": "#211a29",
+    "panel-2": "#2a2233",
+    "well": "#150f1a",
+    "line": "#3b3147",
+    "ink": "#f5eee2",
+    "dim": "#b8acc2",
+    "gold": "#f2bb45",
+    "gold-deep": "#a97b22",
+    "gold-rgb": "242 187 69",
+    "cool": "#6fd6cb",
+    "cool-2": "#3f9fb8",
+    "radius": "6px"
+  },
+  "fonts": {
+    "body": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+    "display": "Georgia, \"Times New Roman\", serif"
+  }
+}

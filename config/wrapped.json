@@ -1,0 +1,93 @@
+{
+  "_what": "Settings for hangout-wrapped. Change behaviour here, never in a script.",
+
+  "envFile": "../ask-johnny/.env",
+  "_envFile": "Where BOT_TOKEN and GUILD_ID live. Relative to this repository. Only those two keys are read.",
+
+  "expectGuildName": "Hangout",
+  "_expectGuildName": "The scan refuses to read a server whose name does not hold this text.",
+
+  "apiBase": "https://discord.com/api/v10",
+  "timeoutMs": 20000,
+  "requestGapMs": 350,
+  "_requestGapMs": "A fixed wait between requests. The scan is one polite reader, never a burst.",
+  "rateLimitRetries": 4,
+  "rateLimitMaxWaitMs": 30000,
+  "pageSize": 100,
+  "maxPagesPerChannel": 2000,
+  "_maxPagesPerChannel": "A stop for a runaway loop. 2000 pages is 200 000 messages in one channel.",
+
+  "channelTypes": [0, 5, 2],
+  "_channelTypes": "0 text, 5 announcement, 2 voice (its text chat). Threads are found from these.",
+  "readThreads": true,
+  "skipChannels": [],
+  "_skipChannels": "Channel names to leave out of the scan, without the #.",
+
+  "year": 2026,
+  "yearStartOffset": "-04:00",
+  "_year": "The calendar year to count, in Atlantic time. A message from 1 January 00:00 of this year up to 1 January 00:00 of the next is counted. '--year 2027' on any script overrides it for one run. yearStartOffset is the zone's offset from UTC on 1 January.",
+  "timezone": "America/Halifax",
+  "timezoneLabel": "Atlantic time",
+
+  "proof": {
+    "channel": "general",
+    "limit": 25,
+    "minBodyShare": 0.5
+  },
+  "_proof": "The first fetch. It proves message text comes back before the full scan starts.",
+
+  "hours": {
+    "nightOwl": [0, 1, 2, 3, 4],
+    "earlyBird": [5, 6, 7, 8]
+  },
+  "_hours": "Local hours (0 to 23) that count as night-owl and early-bird messages.",
+
+  "thresholds": {
+    "minMessagesForCard": 1,
+    "minMessagesForHabits": 20,
+    "_minMessagesForHabits": "Below this, busiest hour, busiest weekday, shares and rates show nothing.",
+    "minMessagesForAward": 30,
+    "minMessagesForWords": 40,
+    "minWordUses": 4,
+    "minWordLength": 3,
+    "topWords": 8,
+    "topEmoji": 5,
+    "minActiveDaysForStreak": 5,
+    "minRepliesForPartner": 3,
+    "minReactionsForTopEmoji": 3,
+    "minLettersForCaps": 6,
+    "_minLettersForCaps": "A message is a shout when it has this many letters and all are capitals. Six keeps LMAO and WTF out.",
+    "adjacencyMinutes": 5,
+    "minAdjacencyForPartner": 15,
+    "_adjacency": "A message within adjacencyMinutes of another person's message in the same channel counts as talking with that person.",
+    "minSignatureLift": 1.5,
+    "_minSignatureLift": "A signature word is one the member uses at least this many times more often than the others do.",
+    "sessionGapHours": 6,
+    "_sessionGapHours": "A channel silent this long is a new conversation. The next message starts one; the last one before the gap had the last word.",
+    "monologueMinRun": 4,
+    "minServerMessagesForRecap": 50
+  },
+
+  "laughs": ["lol", "lmao", "lmfao", "rofl", "haha", "hehe", "kek", "lul", "lulz"],
+  "_laughs": "A word that is one of these, or starts with haha / hehe / lmao / lol and holds only its letters repeated, counts as one laugh.",
+
+  "swears": ["bitch", "bitches", "fuck", "fucking", "fucked", "fucker", "fucks", "fuckin", "shit", "shitty", "bullshit", "damn", "dammit", "goddamn", "hell", "ass", "asshole", "bastard", "crap", "piss", "pissed", "wtf", "ffs"],
+  "_swears": "Counted, never quoted. Ordinary swearing only. A slur is never on this list and never on the page.",
+
+  "gifHosts": ["tenor.com", "media.tenor.com", "c.tenor.com", "giphy.com", "media.giphy.com", "klipy.com"],
+  "ignoreLinkHosts": ["cdn.discordapp.com", "media.discordapp.net", "discord.com"],
+  "_ignoreLinkHosts": "A link to Discord itself is not counted as a link.",
+  "hostAliases": { "youtu.be": "youtube.com", "m.youtube.com": "youtube.com", "music.youtube.com": "youtube.com", "m.facebook.com": "facebook.com", "fb.watch": "facebook.com", "x.com": "twitter.com", "vm.tiktok.com": "tiktok.com" },
+  "_hostAliases": "Two addresses of one site count as one site.",
+  "_gifHosts": "A link to one of these hosts, or a link that ends in .gif, is a GIF and not a link.",
+
+  "johnnyNames": ["Ask-Johnny", "Johnny"],
+  "_johnnyNames": "Bot account names that count as Johnny.",
+
+  "output": {
+    "pageName": "hangout-wrapped-{year}.html",
+    "postsFolder": "hangout-wrapped-{year}-posts",
+    "downloads": "C:/Users/Doerk/Downloads"
+  },
+  "postMaxChars": 2000
+}

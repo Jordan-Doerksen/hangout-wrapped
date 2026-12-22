@@ -1,0 +1,30 @@
+{
+  "_what": "Words left out of favourite words and signature words. Lowercase, no apostrophe: \"don't\" is \"dont\".",
+  "words": [
+    "a", "about", "above", "actually", "after", "again", "against", "ago", "ah", "aint", "all", "almost", "alright", "already", "also",
+    "although", "always", "am", "amp", "an", "and", "another", "any", "anyone", "anything", "are", "arent", "around", "as",
+    "at", "away", "back", "bad", "basically", "bc", "be", "because", "been", "before", "being", "below", "best", "better",
+    "between", "big", "bit", "both", "btw", "but", "by", "came", "can", "cannot", "cant", "cause", "com", "come", "cool",
+    "could", "couldnt", "cuz", "day", "days", "did", "didnt", "do", "does", "doesnt", "doing", "done", "dont", "down",
+    "during", "each", "else", "even", "ever", "every", "everyone", "everything", "feel", "feels", "felt", "few", "first", "for",
+    "from", "further", "get", "gets", "getting", "go", "goes", "going", "gone", "gonna", "good", "got", "gotcha", "gotta",
+    "great", "gt", "guess", "had", "hadnt", "has", "hasnt", "have", "havent", "having", "he", "hed", "hello", "her", "here",
+    "heres", "hers", "herself", "hes", "hey", "hi", "him", "himself", "his", "hmm", "how", "hows", "http", "https", "i",
+    "id", "idk", "if", "ill", "im", "imo", "in", "into", "is", "isnt", "it", "its", "itself", "ive", "just", "kind",
+    "kinda", "knew", "know", "knows", "last", "left", "let", "lets", "like", "literally", "little", "look", "looks", "lot",
+    "lots", "lt", "made", "make", "makes", "many", "may", "maybe", "me", "mean", "means", "meant", "might", "more", "most",
+    "much", "must", "mustnt", "my", "myself", "nah", "need", "needs", "never", "new", "next", "nice", "no", "nope", "nor",
+    "not", "nothing", "now", "of", "off", "oh", "ok", "okay", "old", "on", "once", "one", "only", "or", "other", "ought",
+    "our", "ours", "ourselves", "out", "over", "own", "per", "play", "played", "playing", "please", "pretty", "probably",
+    "put", "really", "right", "said", "same", "saw", "say", "says", "see", "seen", "shall", "shant", "she", "shed", "shell",
+    "shes", "should", "shouldnt", "so", "some", "someone", "something", "sorry", "sort", "sorta", "still", "stuff", "such",
+    "sure", "take", "tbh", "tell", "than", "thank", "thanks", "that", "thats", "the", "their", "theirs", "them",
+    "themselves", "then", "there", "theres", "these", "they", "theyd", "theyll", "theyre", "theyve", "thing", "things",
+    "think", "thinks", "this", "tho", "those", "though", "thought", "through", "time", "times", "to", "today", "told",
+    "tomorrow", "tonight", "too", "took", "tried", "try", "trying", "two", "uh", "um", "under", "until", "up", "use",
+    "used", "using", "very", "via", "wanna", "want", "wanted", "wants", "was", "wasnt", "way", "we", "wed", "well", "went",
+    "were", "werent", "weve", "what", "whats", "when", "whens", "where", "wheres", "which", "while", "who", "whom", "whos",
+    "why", "whys", "will", "with", "wont", "work", "worked", "works", "would", "wouldnt", "www", "yall", "yea", "yeah",
+    "yep", "yes", "yesterday", "yet", "you", "youd", "youll", "your", "youre", "yours", "yourself", "yourselves", "youve"
+  ]
+}
